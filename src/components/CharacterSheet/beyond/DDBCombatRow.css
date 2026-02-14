@@ -1,0 +1,119 @@
+.ddb-combat-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: var(--ddb-body-bg, #3d3d3d);
+  border-bottom: 2px solid var(--ddb-header-border, #c41e3a);
+}
+
+.ddb-combat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 80px;
+  padding: 0.4rem 0.5rem;
+  background: var(--ddb-panel-bg, #fff);
+  border: 2px solid var(--ddb-accent, #c41e3a);
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.ddb-combat-card__top {
+  font-size: 0.6rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #555;
+}
+
+.ddb-combat-card__value {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #222;
+  margin: 0.2rem 0;
+}
+
+.ddb-combat-card__value--large {
+  font-size: 1.5rem;
+}
+
+.ddb-combat-card__bottom {
+  font-size: 0.6rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #555;
+}
+
+.ddb-combat-card--empty {
+  min-width: 100px;
+}
+
+.ddb-combat-card--empty .ddb-combat-card__bottom {
+  margin-top: auto;
+}
+
+.ddb-combat-card--init {
+  gap: 0.2rem;
+}
+
+.ddb-combat-card--init .dice-roller__button {
+  padding: 0.2rem 0.4rem;
+  font-size: 0.7rem;
+  border: 1px solid var(--ddb-accent, #c41e3a);
+  border-radius: 4px;
+}
+
+.ddb-combat-card--ac {
+  min-width: 90px;
+}
+
+.ddb-combat-card--hp {
+  min-width: 140px;
+  align-items: stretch;
+}
+
+.ddb-combat-card__hp-line {
+  font-size: 0.7rem;
+  color: #333;
+  margin-bottom: 0.25rem;
+}
+
+.ddb-combat-card__hp-btns {
+  display: flex;
+  gap: 0.35rem;
+  margin-bottom: 0.25rem;
+}
+
+.ddb-combat-card__hp-btn {
+  flex: 1;
+  padding: 0.25rem 0.4rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--ddb-text-on-accent, #fff);
+  background: var(--ddb-accent, #c41e3a);
+  border: 1px solid var(--ddb-accent-hover, #a01830);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.ddb-combat-card__hp-btn:hover {
+  background: var(--ddb-accent-hover, #a01830);
+}
+
+.ddb-combat-card--def,
+.ddb-combat-card--cond {
+  min-width: 100px;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.ddb-combat-card__sub {
+  font-size: 0.65rem;
+  color: #666;
+  margin-top: 0.2rem;
+}

@@ -1,0 +1,48 @@
+.character-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.5rem 0.85rem;
+  background: var(--modular-banner-bg, var(--bg-secondary));
+  border-bottom: 2px solid var(--modular-border, var(--border-color));
+}
+
+.modular-sheet .character-banner {
+  background: linear-gradient(135deg, var(--modular-banner-bg) 0%, var(--modular-banner-accent) 100%);
+  border-bottom-color: var(--modular-accent);
+}
+
+.character-banner__identity {
+  min-width: 0;
+}
+
+.character-banner__name {
+  margin: 0;
+  font-family: var(--heading-font);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--modular-text, var(--text-primary));
+  letter-spacing: 0.02em;
+}
+
+.character-banner__meta {
+  margin: 0.2rem 0 0 0;
+  font-size: 0.9rem;
+  color: var(--modular-meta, var(--text-secondary));
+}
+
+.character-banner__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.character-banner__alignment {
+  font-size: 0.95rem;
+  color: var(--modular-meta, var(--text-secondary));
+  padding: 0.25rem 0.5rem;
+  background: var(--modular-block-bg, var(--bg-tertiary));
+  border-radius: 8px;
+}

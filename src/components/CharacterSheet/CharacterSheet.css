@@ -1,0 +1,49 @@
+/* Thematic D&D Beyond–style palette for all character sheet layouts */
+.character-sheet {
+  --sheet-bg-primary: #faf8f4;
+  --sheet-bg-secondary: #f5f0e8;
+  --sheet-bg-tertiary: #e8e0d5;
+  --sheet-border: #d4c9b8;
+  --sheet-text-primary: #2c2416;
+  --sheet-text-secondary: #5c5244;
+  --sheet-accent: #8b6914;
+  --sheet-accent-soft: #c9a227;
+  --sheet-shadow: rgba(139, 105, 20, 0.08);
+
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: var(--sheet-bg-primary);
+}
+
+.character-sheet__quick-actions {
+  flex-shrink: 0;
+}
+
+.character-sheet__quick-actions + * {
+  flex: 1;
+  min-height: 0;
+}
+
+/* Stats tab: abilities and skills side-by-side on desktop to reduce scroll */
+.character-sheet__stats {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+@media (min-width: 700px) {
+  .character-sheet__stats {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.6rem;
+    align-items: start;
+  }
+
+  .character-sheet__stats .ability-scores {
+    position: sticky;
+    top: 0;
+  }
+}

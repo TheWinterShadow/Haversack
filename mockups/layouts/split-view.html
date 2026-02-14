@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Split View Layout</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #4A90E2;
+            text-decoration: none;
+        }
+        .header {
+            padding: 20px;
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+        }
+        .split-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 600px;
+        }
+        .column {
+            padding: 25px;
+            border-right: 2px solid #ecf0f1;
+        }
+        .column:last-child {
+            border-right: none;
+        }
+        .column h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #3498db;
+        }
+        .ability-scores {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .ability {
+            text-align: center;
+            padding: 12px;
+            background: #f8f9fa;
+            border-radius: 6px;
+        }
+        .ability-name {
+            font-weight: 600;
+            color: #6c757d;
+            font-size: 0.9em;
+        }
+        .ability-score {
+            font-size: 1.5em;
+            font-weight: 600;
+            color: #212529;
+        }
+        .ability-mod {
+            color: #3498db;
+            font-size: 0.9em;
+        }
+        .stat-card {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 15px;
+        }
+        .action-btn {
+            padding: 10px 20px;
+            background: #3498db;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            margin: 5px;
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Back to Layout Selection</a>
+        
+        <div class="header">
+            <h1>Jaqobis</h1>
+            <p style="opacity: 0.9; margin-top: 5px;">Druid 4 | Human | Guide | AC: 14 | HP: 32/32</p>
+        </div>
+        
+        <div class="split-container">
+            <div class="column">
+                <h2>Character Stats</h2>
+                
+                <div style="margin-bottom: 25px;">
+                    <h3 style="color: #6c757d; margin-bottom: 10px; font-size: 1em;">Ability Scores</h3>
+                    <div class="ability-scores">
+                        <div class="ability">
+                            <div class="ability-name">STR</div>
+                            <div class="ability-score">14</div>
+                            <div class="ability-mod">+2</div>
+                        </div>
+                        <div class="ability">
+                            <div class="ability-name">DEX</div>
+                            <div class="ability-score">14</div>
+                            <div class="ability-mod">+2</div>
+                        </div>
+                        <div class="ability">
+                            <div class="ability-name">CON</div>
+                            <div class="ability-score">14</div>
+                            <div class="ability-mod">+2</div>
+                        </div>
+                        <div class="ability">
+                            <div class="ability-name">INT</div>
+                            <div class="ability-score">14</div>
+                            <div class="ability-mod">+2</div>
+                        </div>
+                        <div class="ability">
+                            <div class="ability-name">WIS</div>
+                            <div class="ability-score">14</div>
+                            <div class="ability-mod">+2</div>
+                        </div>
+                        <div class="ability">
+                            <div class="ability-name">CHA</div>
+                            <div class="ability-score">14</div>
+                            <div class="ability-mod">+2</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <h3 style="color: #2c3e50; margin-bottom: 10px;">Skills</h3>
+                    <p style="color: #6c757d; font-size: 0.9em;">Perception +6</p>
+                    <p style="color: #6c757d; font-size: 0.9em;">Stealth +6</p>
+                    <p style="color: #6c757d; font-size: 0.9em;">Survival +6</p>
+                </div>
+                
+                <div class="stat-card">
+                    <h3 style="color: #2c3e50; margin-bottom: 10px;">Equipment</h3>
+                    <p style="color: #6c757d; font-size: 0.9em;">Sickle, Shortbow, Staff</p>
+                </div>
+            </div>
+            
+            <div class="column">
+                <h2>Combat & Actions</h2>
+                
+                <div class="stat-card">
+                    <h3 style="color: #2c3e50; margin-bottom: 10px;">Combat Stats</h3>
+                    <p style="margin-bottom: 8px;"><strong>AC:</strong> 14</p>
+                    <p style="margin-bottom: 8px;"><strong>HP:</strong> 32 / 32</p>
+                    <p><strong>Initiative:</strong> +2</p>
+                </div>
+                
+                <div class="stat-card">
+                    <h3 style="color: #2c3e50; margin-bottom: 10px;">Quick Actions</h3>
+                    <button class="action-btn">Roll d20</button>
+                    <button class="action-btn">Attack</button>
+                    <button class="action-btn">Cast Spell</button>
+                    <button class="action-btn">Skill Check</button>
+                </div>
+                
+                <div class="stat-card">
+                    <h3 style="color: #2c3e50; margin-bottom: 10px;">Spells</h3>
+                    <p style="margin-bottom: 8px;"><strong>1st Level:</strong> 4 / 4</p>
+                    <p><strong>2nd Level:</strong> 3 / 3</p>
+                </div>
+                
+                <div class="stat-card">
+                    <h3 style="color: #2c3e50; margin-bottom: 10px;">Campaign Notes</h3>
+                    <p style="color: #6c757d; font-size: 0.9em;">Session notes and events...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

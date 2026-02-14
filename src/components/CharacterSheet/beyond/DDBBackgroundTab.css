@@ -1,0 +1,57 @@
+.ddb-background-tab {
+  padding: 0.5rem 0;
+}
+
+.ddb-background-tab__section {
+  margin-bottom: 1rem;
+}
+
+.ddb-background-tab__section:last-child {
+  margin-bottom: 0;
+}
+
+.ddb-background-tab__title {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #222;
+}
+
+.ddb-background-tab__dl {
+  margin: 0;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.35rem 1rem;
+  font-size: 0.85rem;
+}
+
+.ddb-background-tab__row {
+  display: contents;
+}
+
+.ddb-background-tab__dt {
+  margin: 0;
+  font-weight: 600;
+  color: #555;
+}
+
+.ddb-background-tab__dd {
+  margin: 0;
+  color: #222;
+}
+
+.ddb-background-tab__text,
+.ddb-background-tab__list {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #333;
+  line-height: 1.5;
+}
+
+.ddb-background-tab__list {
+  padding-left: 1.25rem;
+}
+
+.ddb-background-tab__list li {
+  margin-bottom: 0.25rem;
+}

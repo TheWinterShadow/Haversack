@@ -1,0 +1,52 @@
+.import-export {
+  padding: 1rem;
+}
+
+.import-export__title {
+  margin: 0 0 1.5rem 0;
+  font-family: var(--heading-font);
+  font-size: 1.5rem;
+  color: var(--text-primary);
+}
+
+.import-export__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.import-export__section {
+  padding: 1.5rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+}
+
+.import-export__section-title {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.import-export__description {
+  margin: 0 0 1rem 0;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.import-export__import-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .import-export__import-buttons {
+    flex-direction: column;
+  }
+
+  .import-export__import-buttons .button {
+    width: 100%;
+  }
+}

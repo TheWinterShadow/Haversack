@@ -1,0 +1,63 @@
+.roll-history {
+  padding: 1rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+}
+
+.roll-history__title {
+  margin: 0 0 0.75rem 0;
+  font-size: 1rem;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.roll-history__empty {
+  color: var(--text-secondary);
+  font-style: italic;
+  margin: 0;
+}
+
+.roll-history__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.roll-history__item {
+  padding: 0.5rem;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: calc(var(--border-radius) - 2px);
+  font-family: var(--monospace-font);
+  font-size: 0.875rem;
+}
+
+.roll-history__notation {
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.roll-history__details {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-secondary);
+}
+
+.roll-history__rolls {
+  color: var(--text-primary);
+}
+
+.roll-history__modifier {
+  color: var(--text-secondary);
+}
+
+.roll-history__total {
+  font-weight: bold;
+  color: var(--accent-primary);
+  margin-left: auto;
+}

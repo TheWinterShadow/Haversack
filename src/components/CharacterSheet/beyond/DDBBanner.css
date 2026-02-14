@@ -1,0 +1,122 @@
+.ddb-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 0.5rem 1rem;
+  background: var(--ddb-header-bg, #2d2d2d);
+  color: var(--ddb-text-on-accent, #fff);
+  border-bottom: 2px solid var(--ddb-header-border, #c41e3a);
+}
+
+.ddb-banner__left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.ddb-banner__portrait {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  border: 2px solid var(--ddb-header-border, #c41e3a);
+  border-radius: 4px;
+  background: #1a1a1a;
+}
+
+.ddb-banner__identity {
+  min-width: 0;
+}
+
+.ddb-banner__name {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.ddb-banner__meta,
+.ddb-banner__level {
+  margin: 0.15rem 0 0 0;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.ddb-banner__btn--manage {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ddb-text-on-accent, #fff);
+  background: transparent;
+  border: 2px solid var(--ddb-accent, #c41e3a);
+  border-radius: 4px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.ddb-banner__btn--manage:hover:not(:disabled) {
+  background: var(--ddb-accent, #c41e3a);
+}
+
+.ddb-banner__btn--manage:disabled,
+.ddb-banner__action:disabled,
+.ddb-banner__icon-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.ddb-banner__right {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.ddb-banner__action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  padding: 0.4rem 0.5rem;
+  min-width: 56px;
+  font-size: 0.65rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--ddb-text-on-accent, #fff);
+  background: transparent;
+  border: 2px solid var(--ddb-accent, #c41e3a);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.ddb-banner__action:hover {
+  background: var(--ddb-accent-hover, #a01830);
+  opacity: 0.9;
+}
+
+.ddb-banner__action-icon {
+  font-size: 1.1rem;
+}
+
+.ddb-banner__icon-btn {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  color: var(--ddb-text-on-accent, #fff);
+  background: transparent;
+  border: 2px solid var(--ddb-accent, #c41e3a);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.ddb-banner__icon-btn:hover:not(:disabled) {
+  background: var(--ddb-accent-hover, #a01830);
+  opacity: 0.9;
+}

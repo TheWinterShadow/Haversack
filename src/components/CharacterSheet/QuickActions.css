@@ -1,0 +1,70 @@
+.quick-actions {
+  background: var(--sheet-bg-secondary, var(--bg-secondary));
+  border-bottom: 2px solid var(--sheet-border, var(--border-color));
+}
+
+.quick-actions__toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  width: 100%;
+  padding: 0.4rem 0.75rem;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-family: inherit;
+  text-align: left;
+  color: var(--sheet-text-secondary, var(--text-secondary));
+  transition: background 0.2s ease;
+}
+
+.quick-actions__toggle:hover {
+  background: var(--sheet-bg-tertiary, var(--bg-tertiary));
+  color: var(--sheet-text-primary, var(--text-primary));
+}
+
+.quick-actions__label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.quick-actions__chevron {
+  font-size: 0.7rem;
+  opacity: 0.8;
+}
+
+.quick-actions__content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  padding: 0.5rem 0.75rem;
+  border-top: 1px solid var(--sheet-border, var(--border-color));
+}
+
+.quick-actions__group {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.quick-actions__saves .quick-actions__saves-label {
+  font-size: 0.85rem;
+  color: var(--sheet-text-secondary, var(--text-secondary));
+  margin-right: 0.35rem;
+  font-weight: 600;
+}
+
+.quick-actions__saves-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.quick-actions .dice-roller__button {
+  padding: 0.45rem 0.7rem;
+  font-size: 0.85rem;
+  border-radius: 8px;
+}

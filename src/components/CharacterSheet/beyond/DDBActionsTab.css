@@ -1,0 +1,113 @@
+.ddb-actions-tab {
+  padding: 0.5rem 0;
+}
+
+.ddb-actions-tab__section {
+  margin-bottom: 1rem;
+}
+
+.ddb-actions-tab__section:last-child {
+  margin-bottom: 0;
+}
+
+.ddb-actions-tab__section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.ddb-actions-tab__title {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #222;
+}
+
+.ddb-actions-tab__manage {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #fff;
+  background: #c41e3a;
+  border: 1px solid #a01830;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.ddb-actions-tab__manage:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ddb-actions-tab__attacks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ddb-actions-tab__attack {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 0.5rem 0.6rem;
+  margin-bottom: 0.35rem;
+  background: #f8f8f8;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+}
+
+.ddb-actions-tab__attack-icon {
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.ddb-actions-tab__attack-body {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  align-items: baseline;
+  font-size: 0.85rem;
+  color: #333;
+}
+
+.ddb-actions-tab__attack-name {
+  font-weight: 700;
+  color: #222;
+}
+
+.ddb-actions-tab__attack-range,
+.ddb-actions-tab__attack-hit,
+.ddb-actions-tab__attack-damage {
+  color: #555;
+}
+
+.ddb-actions-tab__attack-notes {
+  width: 100%;
+  font-size: 0.75rem;
+  color: #666;
+}
+
+.ddb-actions-tab__attack .dice-roller__button {
+  padding: 0.3rem 0.5rem;
+  font-size: 0.75rem;
+  border: 1px solid var(--ddb-accent, #c41e3a);
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.ddb-actions-tab__empty {
+  font-size: 0.9rem;
+  color: #666;
+  font-style: italic;
+  padding: 0.5rem 0;
+}
+
+.ddb-actions-tab__combat-list {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #555;
+  line-height: 1.5;
+}

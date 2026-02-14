@@ -1,0 +1,82 @@
+.ddb-skills {
+  background: var(--ddb-panel-bg, #fff);
+  border: 2px solid var(--ddb-panel-border, #c41e3a);
+  border-radius: 6px;
+  padding: 0.5rem 0.6rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.ddb-skills__header {
+  display: grid;
+  grid-template-columns: 24px 36px 1fr 48px minmax(80px, auto);
+  gap: 0.5rem;
+  padding: 0.25rem 0;
+  margin-bottom: 0.25rem;
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #555;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.ddb-skills__row {
+  display: grid;
+  grid-template-columns: 24px 36px 1fr 48px minmax(80px, auto);
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.25rem 0;
+  font-size: 0.85rem;
+  border-radius: 3px;
+}
+
+.ddb-skills__row:hover .ddb-skills__dot-btn {
+  border-color: #666;
+}
+
+.ddb-skills__dot-btn {
+  width: 10px;
+  height: 10px;
+  min-width: 10px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid #999;
+  background: transparent;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.ddb-skills__dot-btn:hover {
+  border-color: var(--ddb-accent, #c41e3a);
+}
+
+.ddb-skills__dot-btn.ddb-skills__dot--fill {
+  background: #333;
+  border-color: #333;
+}
+
+.ddb-skills__roll {
+  display: inline-flex;
+  align-items: center;
+}
+
+.ddb-skills__mod {
+  font-weight: 600;
+  color: #555;
+}
+
+.ddb-skills__name {
+  color: #222;
+}
+
+.ddb-skills__bonus {
+  font-weight: 700;
+  color: var(--ddb-accent, #c41e3a);
+}
+
+.ddb-skills__row .dice-roller__button {
+  padding: 0.2rem 0.35rem;
+  font-size: 0.7rem;
+  border: 1px solid var(--ddb-accent, #c41e3a);
+  border-radius: 3px;
+}

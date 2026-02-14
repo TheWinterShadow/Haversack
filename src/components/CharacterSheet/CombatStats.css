@@ -1,0 +1,118 @@
+.combat-stats {
+  padding: 0.2rem 0;
+}
+
+.combat-stats__title {
+  margin: 0 0 0.3rem 0;
+  font-family: var(--heading-font);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--sheet-text-primary, var(--text-primary));
+}
+
+.combat-stats__strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.combat-stats__chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.3rem 0.5rem;
+  background: var(--sheet-bg-secondary, var(--bg-secondary));
+  border: 1px solid var(--sheet-border, var(--border-color));
+  border-radius: 6px;
+}
+
+.combat-stats__chip-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--sheet-text-secondary, var(--text-secondary));
+  font-weight: 600;
+}
+
+.combat-stats__chip-value {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--sheet-accent, var(--accent-primary));
+}
+
+.combat-stats__chip--roll {
+  padding-right: 0.25rem;
+}
+
+.combat-stats__chip--roll .dice-roller__button {
+  padding: 0.2rem 0.4rem;
+  font-size: 0.75rem;
+}
+
+.combat-stats__chip--hp {
+  flex-wrap: wrap;
+}
+
+.combat-stats__hp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.combat-stats__hp-btn {
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--accent-primary);
+  background: var(--bg-primary);
+  color: var(--accent-primary);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: bold;
+  line-height: 1;
+  padding: 0;
+}
+
+.combat-stats__hp-btn:hover {
+  background: var(--accent-primary);
+  color: var(--bg-primary);
+}
+
+.combat-stats__hp-val {
+  font-size: 0.95rem;
+  font-weight: 700;
+  min-width: 3.5ch;
+  text-align: center;
+}
+
+.combat-stats__temp {
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  width: 100%;
+  margin-top: 0.1rem;
+}
+
+.combat-stats__chip--death .combat-stats__chip-value {
+  display: none;
+}
+
+.combat-stats__death-inline {
+  font-size: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+}
+
+.combat-stats__dot {
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+}
+
+.combat-stats__dot--ok {
+  color: var(--success);
+}
+
+.combat-stats__dot--fail {
+  color: var(--danger);
+}

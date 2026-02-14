@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D&D Character Sheet - Theme Mockups</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f0f0f0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #333;
+        }
+        .theme-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        .theme-card {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+        .theme-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        .theme-card h2 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+        .theme-card p {
+            color: #666;
+            margin-bottom: 15px;
+        }
+        .theme-link {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #4A90E2;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: background 0.2s;
+        }
+        .theme-link:hover {
+            background: #357ABD;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>D&D Character Sheet - Design Mockups</h1>
+        <p style="text-align: center; color: #666; margin-bottom: 30px;">
+            Choose between <strong>Color Themes</strong> (12 options) or <strong>Layout Designs</strong> (8 options)
+        </p>
+        
+        <div style="text-align: center; margin-bottom: 40px;">
+            <a href="layouts/index.html" style="display: inline-block; padding: 15px 30px; background: #27ae60; color: white; text-decoration: none; border-radius: 8px; margin-right: 20px; font-weight: 600;">
+                View Layout Designs
+            </a>
+            <span style="color: #666;">or</span>
+        </div>
+        
+        <h2 style="text-align: center; color: #333; margin-bottom: 20px;">Color Themes</h2>
+        <p style="text-align: center; color: #666; margin-bottom: 30px;">
+            Click on any theme to view a visual mockup with color and styling
+        </p>
+        
+        <div class="theme-grid">
+            <div class="theme-card">
+                <h2>1. Parchment & Ink</h2>
+                <p>Classic fantasy with warm cream and brown ink</p>
+                <a href="parchment.html" class="theme-link">View Mockup</a>
+            </div>
+            
+            <div class="theme-card">
+                <h2>2. Midnight Dungeon</h2>
+                <p>Dark mode with purple and cyan accents</p>
+                <a href="midnight.html" class="theme-link">View Mockup</a>
+            </div>
+            
+            <div class="theme-card">
+                <h2>3. Forest Grove</h2>
+                <p>Nature-inspired with greens and earth tones</p>
+                <a href="forest.html" class="theme-link">View Mockup</a>
+            </div>
+            
+            <div class="theme-card">
+                <h2>4. Arcane Library</h2>
+                <p>Scholarly with deep blues and purples</p>
+                <a href="arcane.html" class="theme-link">View Mockup</a>
+            </div>
+            
+            <div class="theme-card">
+                <h2>5. Minimalist Modern</h2>
+                <p>Clean and simple with maximum readability</p>
+                <a href="minimalist.html" class="theme-link">View Mockup</a>
+            </div>
+            
+            <div class="theme-card">
+                <h2>6. Steampunk Workshop</h2>
+                <p>Industrial with brass and copper</p>
+                <a href="steampunk.html" class="theme-link">View Mockup</a>
+            </div>
+            
+            <div class="theme-card">
+                <h2>7. Cyberpunk Neon</h2>
+                <p>Futuristic with neon colors</p>
+                <a href="cyberpunk.html" class="theme-link">View Mockup</a>
+            </div>
+            
+            <div class="theme-card">
+                <h2>8. Eldritch Horror</h2>
+                <p>Cosmic horror with deep purples</p>
+                <a href="eldritch.html" class="theme-link">View Mockup</a>
+            </div>
+            
+            <div class="theme-card">
+                <h2>9. Sunset Tavern</h2>
+                <p>Warm and cozy with oranges and reds</p>
+                <a href="sunset.html" class="theme-link">View Mockup</a>
+            </div>
+            
+            <div class="theme-card">
+                <h2>10. Ocean Depths</h2>
+                <p>Aquatic with blues and teals</p>
+                <a href="ocean.html" class="theme-link">View Mockup</a>
+            </div>
+            
+            <div class="theme-card">
+                <h2>11. High Fantasy Ornate</h2>
+                <p>Regal with gold and jewel tones</p>
+                <a href="ornate.html" class="theme-link">View Mockup</a>
+            </div>
+            
+            <div class="theme-card">
+                <h2>12. Crimson Battlefield</h2>
+                <p>Warrior theme with reds and blacks</p>
+                <a href="crimson.html" class="theme-link">View Mockup</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

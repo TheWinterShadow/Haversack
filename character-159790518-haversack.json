@@ -1,0 +1,585 @@
+[
+  {
+    "id": "dndbeyond-159790518",
+    "name": "Jaqobis",
+    "class": "Druid",
+    "level": 4,
+    "species": "Human",
+    "background": "Guide",
+    "alignment": "Chaotic Good",
+    "experiencePoints": 0,
+    "ruleset": "2024",
+    "abilities": {
+      "strength": 12,
+      "dexterity": 13,
+      "constitution": 14,
+      "intelligence": 8,
+      "wisdom": 15,
+      "charisma": 10
+    },
+    "hitPoints": {
+      "current": 23,
+      "max": 23
+    },
+    "armorClass": 14,
+    "initiative": 1,
+    "speed": 30,
+    "proficiencyBonus": 2,
+    "hitDice": {
+      "type": "d8",
+      "current": 4,
+      "max": 4
+    },
+    "deathSaves": {
+      "successes": 0,
+      "failures": 0
+    },
+    "heroicInspiration": 0,
+    "skills": {
+      "Acrobatics": {
+        "proficient": false,
+        "expertise": false
+      },
+      "Animal Handling": {
+        "proficient": true,
+        "expertise": false
+      },
+      "Arcana": {
+        "proficient": true,
+        "expertise": false
+      },
+      "Athletics": {
+        "proficient": false,
+        "expertise": false
+      },
+      "Deception": {
+        "proficient": false,
+        "expertise": false
+      },
+      "History": {
+        "proficient": false,
+        "expertise": false
+      },
+      "Insight": {
+        "proficient": false,
+        "expertise": false
+      },
+      "Intimidation": {
+        "proficient": false,
+        "expertise": false
+      },
+      "Investigation": {
+        "proficient": false,
+        "expertise": false
+      },
+      "Medicine": {
+        "proficient": false,
+        "expertise": false
+      },
+      "Nature": {
+        "proficient": false,
+        "expertise": false
+      },
+      "Perception": {
+        "proficient": false,
+        "expertise": false
+      },
+      "Performance": {
+        "proficient": false,
+        "expertise": false
+      },
+      "Persuasion": {
+        "proficient": false,
+        "expertise": false
+      },
+      "Religion": {
+        "proficient": false,
+        "expertise": false
+      },
+      "Sleight of Hand": {
+        "proficient": false,
+        "expertise": false
+      },
+      "Stealth": {
+        "proficient": true,
+        "expertise": false
+      },
+      "Survival": {
+        "proficient": true,
+        "expertise": false
+      }
+    },
+    "savingThrows": {
+      "strength": {
+        "proficient": false
+      },
+      "dexterity": {
+        "proficient": false
+      },
+      "constitution": {
+        "proficient": false
+      },
+      "intelligence": {
+        "proficient": true
+      },
+      "wisdom": {
+        "proficient": true
+      },
+      "charisma": {
+        "proficient": false
+      }
+    },
+    "weapons": [
+      {
+        "id": "inv-946926329",
+        "name": "Sickle",
+        "type": "melee",
+        "damage": "1d4",
+        "damageType": "Slashing",
+        "properties": [
+          {
+            "id": 4,
+            "name": "Light",
+            "description": "<p>When you take the [action]Attack[/action] action on your turn and attack with a Light weapon, you can make one extra attack as a Bonus Action later on the same turn. That extra attack must be made with a different Light weapon, and you don’t add your ability modifier to the extra attack’s damage unless that modifier is negative. For example, you can attack with a [items]Shortsword[/items] in one hand and a [items]Dagger[/items] in the other using the [action]Attack[/action] action and a Bonus Action, but you don’t add your Strength or Dexterity modifier to the damage roll of the Bonus Action unless that modifier is negative.</p>",
+            "notes": null
+          },
+          {
+            "id": 20,
+            "name": "Nick",
+            "description": "<p>When you make the extra attack of the [wprop]Light[/wprop] property, you can make it as part of the [action]Attack[/action] action instead of as a Bonus Action. You can make this extra attack only once per turn.</p>",
+            "notes": null
+          }
+        ],
+        "notes": "Proficiency with a Sickle allows you to add your proficiency bonus to the attack roll for any attack you make with it. This weapon has the following mastery property. To use this property, you must have a feature that lets you use it. Nick. When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. You can make this extra attack only once per turn."
+      },
+      {
+        "id": "inv-946926339",
+        "name": "Shortbow",
+        "type": "ranged",
+        "damage": "1d6",
+        "damageType": "Piercing",
+        "properties": [
+          {
+            "id": 1,
+            "name": "Ammunition",
+            "description": "<p>You can use a weapon that has the Ammunition property to make a ranged attack only if you have ammunition to fire from it. The type of ammunition required is specified with the weapon’s range. Each attack expends one piece of ammunition. Drawing the ammunition is part of the attack (you need a free hand to load a one-handed weapon). After a fight, you can spend 1 minute to recover half the ammunition (round down) you used in the fight; the rest is lost.</p>",
+            "notes": null
+          },
+          {
+            "id": 7,
+            "name": "Range",
+            "description": "<p>A Range weapon has a range in parentheses after the [wprop]Ammunition[/wprop] or [wprop]Thrown[/wprop] property. The range lists two numbers. The first is the weapon’s normal range in feet, and the second is the weapon’s long range. When attacking a target beyond normal range, you have [rules]Disadvantage[/rules] on the attack roll. You can’t attack a target beyond the long range.</p>",
+            "notes": null
+          },
+          {
+            "id": 11,
+            "name": "Two-Handed",
+            "description": "<p>A Two-Handed weapon requires two hands when you attack with it.</p>",
+            "notes": null
+          },
+          {
+            "id": 25,
+            "name": "Vex",
+            "description": "<p>If you hit a creature with this weapon and deal damage to the creature, you have Advantage on your next attack roll against that creature before the end of your next turn.</p>",
+            "notes": null
+          }
+        ],
+        "notes": "Proficiency with a Shortbow allows you to add your proficiency bonus to the attack roll for any attack you make with it. This weapon has the following mastery property. To use this property, you must have a feature that lets you use it. Vex. If you hit a creature with this weapon and deal damage to the creature, you have Advantage on your next attack roll against that creature before the end of your next turn."
+      }
+    ],
+    "armor": {
+      "id": "inv-946926327",
+      "name": "Leather",
+      "type": "light",
+      "baseAC": 11,
+      "maxDexBonus": 999,
+      "stealthDisadvantage": false,
+      "notes": "The breastplate and shoulder protectors of this armor are made of leather that has been stiffened by being boiled in oil. The rest of the armor is made of softer and more flexible materials."
+    },
+    "shield": {
+      "id": "inv-946926328",
+      "name": "Shield",
+      "acBonus": 2,
+      "notes": "Shields require the Utilize action to Don or Doff. You gain the Armor Class benefit of a Shield only if you have training with it."
+    },
+    "equipment": [
+      {
+        "id": "inv-946926326",
+        "name": "Backpack",
+        "quantity": 1,
+        "weight": 5,
+        "description": "A Backpack holds up to 30 pounds within 1 cubic foot. It can also serve as a saddlebag."
+      },
+      {
+        "id": "inv-946926341",
+        "name": "Cartographer's Tools",
+        "quantity": 1,
+        "weight": 6,
+        "description": "Ability: Wisdom Utilize: Draft a map of a small area (DC 15) Craft: Map If you have proficiency with a tool, add your Proficiency Bonus to any ability check you make that uses the tool. If you have proficiency in a skill that’s used with that check, you have Advantage on the check too."
+      },
+      {
+        "id": "inv-946926342",
+        "name": "Bedroll",
+        "quantity": 1,
+        "weight": 7,
+        "description": "A Bedroll sleeps one Small or Medium creature. While in a Bedroll, you automatically succeed on saving throws against extreme cold (see the Dungeon Master’s Guide )."
+      },
+      {
+        "id": "inv-946926343",
+        "name": "Tent",
+        "quantity": 1,
+        "weight": 20,
+        "description": "A Tent sleeps up to two Small or Medium creatures."
+      },
+      {
+        "id": "inv-946926338",
+        "name": "Herbalism Kit",
+        "quantity": 1,
+        "weight": 3,
+        "description": "Ability: Intelligence Utilize: Identify a plant (DC 10) Craft: Antitoxin, Candle, Healer’s Kit, Potion of Healing A character who has proficiency with the Herbalism Kit can create a Potion of Healing . Doing so requires using this kit and 25 GP of raw material over the course of 1 day (8 hours of work). If you have proficiency with a tool, add your Proficiency Bonus to any ability check you make that uses the tool. If you have proficiency in a skill that’s used with that check, you have Advantage on the check too."
+      },
+      {
+        "id": "inv-946926340",
+        "name": "Arrows",
+        "quantity": 20,
+        "weight": 1,
+        "description": "Arrows are used with a weapon that has the ammunition property to make a ranged attack. Each time you attack with the weapon, you expend one piece of ammunition. Drawing the ammunition from a quiver, case, or other container is part of the attack (you need a free hand to load a one-handed weapon). At the end of the battle, you can recover half your expended ammunition by taking a minute to search the battlefield."
+      },
+      {
+        "id": "inv-946926330",
+        "name": "Staff",
+        "quantity": 1,
+        "weight": 4,
+        "description": "An Arcane Focus is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus."
+      },
+      {
+        "id": "inv-946926344",
+        "name": "Traveler's Clothes",
+        "quantity": 1,
+        "weight": 4,
+        "description": "Traveler’s Clothes are resilient garments designed for travel in various environments."
+      },
+      {
+        "id": "inv-946926332",
+        "name": "Oil",
+        "quantity": 2,
+        "weight": 1,
+        "description": "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below. Dousing a Creature or an Object. When you take the Attack action, you can replace one of your attacks with throwing an Oil flask. Target one creature or object within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or be covered in oil. If the target takes Fire damage before the oil dries (after 1 minute), the target takes an extra 5 Fire damage from burning oil. Dousing a Space. You can take the Utilize action to pour an Oil flask on level ground to cover a 5-foot-square area within 5 feet of yourself. If lit, the oil burns until the end of the turn 2 rounds from when the oil was lit (or 12 seconds) and deals 5 Fire damage to any creature that enters the area or ends its turn there. A creature can take this damage only once per turn. Fuel. Oil serves as fuel for Lamps and Lanterns. Once lit, a flask of Oil burns for 6 hours in a Lamp or Lantern. That duration doesn’t need to be consecutive; you can extinguish the burning Oil (as a Utilize action) and rekindle it again until it has burned for a total of 6 hours."
+      },
+      {
+        "id": "inv-946926333",
+        "name": "Rations",
+        "quantity": 10,
+        "weight": 2,
+        "description": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See Malnutrition for the risks of not eating."
+      },
+      {
+        "id": "inv-946926334",
+        "name": "Rope",
+        "quantity": 1,
+        "weight": 5,
+        "description": "As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. The Rope can be burst with a successful DC 20 Strength (Athletics) check. You can bind an unwilling creature with the Rope only if the creature has the Grappled, Incapacitated, or Restrained condition. If the creature’s legs are bound, the creature has the Restrained condition until it escapes. Escaping the Rope requires the creature to make a successful DC 15 Dexterity (Acrobatics) check as an action."
+      },
+      {
+        "id": "inv-946926331",
+        "name": "Bedroll",
+        "quantity": 1,
+        "weight": 7,
+        "description": "A Bedroll sleeps one Small or Medium creature. While in a Bedroll, you automatically succeed on saving throws against extreme cold (see the Dungeon Master’s Guide )."
+      },
+      {
+        "id": "inv-946926335",
+        "name": "Tinderbox",
+        "quantity": 1,
+        "weight": 1,
+        "description": "A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a Candle, Lamp, Lantern, or Torch—or anything else with exposed fuel—takes a Bonus Action. Lighting any other fire takes 1 minute."
+      },
+      {
+        "id": "inv-946926336",
+        "name": "Torch",
+        "quantity": 10,
+        "weight": 1,
+        "description": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee weapon. On a hit, the target takes 1 Fire damage."
+      },
+      {
+        "id": "inv-946926337",
+        "name": "Waterskin",
+        "quantity": 1,
+        "weight": 5,
+        "description": "A Waterskin holds up to 4 pints. If you don’t drink sufficient water, you risk dehydration."
+      }
+    ],
+    "coins": {
+      "cp": 0,
+      "sp": 0,
+      "ep": 0,
+      "gp": 12,
+      "pp": 0
+    },
+    "spellcasting": {
+      "ability": "WIS",
+      "saveDC": 12,
+      "attackBonus": 4,
+      "spellSlots": {
+        "1": {
+          "total": 4,
+          "expended": 0
+        },
+        "2": {
+          "total": 2,
+          "expended": 0
+        },
+        "3": {
+          "total": 0,
+          "expended": 0
+        },
+        "4": {
+          "total": 0,
+          "expended": 0
+        },
+        "5": {
+          "total": 0,
+          "expended": 0
+        },
+        "6": {
+          "total": 0,
+          "expended": 0
+        },
+        "7": {
+          "total": 0,
+          "expended": 0
+        },
+        "8": {
+          "total": 0,
+          "expended": 0
+        },
+        "9": {
+          "total": 0,
+          "expended": 0
+        }
+      },
+      "cantrips": [
+        {
+          "id": "spell-5477363",
+          "name": "Starry Wisp",
+          "level": 0,
+          "school": "Evocation",
+          "castingTime": "1",
+          "range": "Ranged",
+          "components": "VS",
+          "duration": "Instantaneous",
+          "description": "You launch a mote of light at one creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d8 Radiant damage, and until the end of your next turn, it emits Dim Light in a 10-foot radius and can’t benefit from the Invisible condition. Cantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).",
+          "ritual": false,
+          "concentration": false,
+          "prepared": true
+        },
+        {
+          "id": "spell-5477266",
+          "name": "Starry Wisp",
+          "level": 0,
+          "school": "Evocation",
+          "castingTime": "1",
+          "range": "Ranged",
+          "components": "VS",
+          "duration": "Instantaneous",
+          "description": "You launch a mote of light at one creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d8 Radiant damage, and until the end of your next turn, it emits Dim Light in a 10-foot radius and can’t benefit from the Invisible condition. Cantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).",
+          "ritual": false,
+          "concentration": false,
+          "prepared": false
+        },
+        {
+          "id": "spell-5477267",
+          "name": "Guidance",
+          "level": 0,
+          "school": "Divination",
+          "castingTime": "1",
+          "range": "Touch",
+          "components": "VS",
+          "duration": "Concentration",
+          "description": "You touch a willing creature and choose a skill. Until the spell ends, the creature adds 1d4 to any ability check using the chosen skill.",
+          "ritual": false,
+          "concentration": true,
+          "prepared": false
+        }
+      ],
+      "spells": [
+        {
+          "id": "spell-5477215",
+          "name": "Speak with Animals",
+          "level": 1,
+          "school": "Divination",
+          "castingTime": "1",
+          "range": "Self",
+          "components": "VS",
+          "duration": "Time",
+          "description": "For the duration, you can comprehend and verbally communicate with Beasts, and you can use any of the Influence action’s skill options with them. Most Beasts have little to say about topics that don’t pertain to survival or companionship, but at minimum, a Beast can give you information about nearby locations and monsters, including whatever it has perceived within the past day.",
+          "ritual": true,
+          "concentration": false,
+          "prepared": true
+        },
+        {
+          "id": "spell-5477217",
+          "name": "Find Familiar",
+          "level": 1,
+          "school": "Conjuration",
+          "castingTime": "1",
+          "range": "Ranged",
+          "components": "VSM",
+          "duration": "Instantaneous",
+          "description": "You gain the service of a familiar, a spirit that takes an animal form you choose: Bat, Cat, Frog, Hawk, Lizard, Octopus, Owl, Rat, Raven, Spider, Weasel, or another Beast that has a Challenge Rating of 0 . Appearing in an unoccupied space within range, the familiar has the statistics of the chosen form, though it is a Celestial, Fey, or Fiend (your choice) instead of a Beast. Your familiar acts independently of you, but it obeys your commands. Telepathic Connection. While your familiar is within 100 feet of you, you can communicate with it telepathically. Additionally, as a Bonus Action, you can see through the familiar’s eyes and hear what it hears until the start of your next turn, gaining the benefits of any special senses it has. Finally, when you cast a spell with a range of touch, your familiar can deliver the touch. Your familiar must be within 100 feet of you, and it must take a Reaction to deliver the touch when you cast the spell. Combat. The familiar is an ally to you and your allies. It rolls its own Initiative and acts on its own turn. A familiar can’t attack, but it can take other actions as normal. Disappearance of the Familiar. When the familiar drops to 0 Hit Points, it disappears. It reappears after you cast this spell again. As a Magic action, you can temporarily dismiss the familiar to a pocket dimension. Alternatively, you can dismiss it forever. As a Magic action while it is temporarily dismissed, you can cause it to reappear in an unoccupied space within 30 feet of you. Whenever the familiar drops to 0 Hit Points or disappears into the pocket dimension, it leaves behind in its space anything it was wearing or carrying. One Familiar Only. You can’t have more than one familiar at a time. If you cast this spell while you have a familiar, you instead cause it to adopt a new eligible form.",
+          "ritual": true,
+          "concentration": false,
+          "prepared": false
+        },
+        {
+          "id": "spell-5477364",
+          "name": "Cure Wounds",
+          "level": 1,
+          "school": "Abjuration",
+          "castingTime": "1",
+          "range": "Touch",
+          "components": "VS",
+          "duration": "Instantaneous",
+          "description": "A creature you touch regains a number of Hit Points equal to 2d8 plus your spellcasting ability modifier. Using a Higher-Level Spell Slot. The healing increases by 2d8 for each spell slot level above 1.",
+          "ritual": false,
+          "concentration": false,
+          "prepared": true
+        },
+        {
+          "id": "spell-5477365",
+          "name": "Moonbeam",
+          "level": 2,
+          "school": "Evocation",
+          "castingTime": "1",
+          "range": "Ranged",
+          "components": "VSM",
+          "duration": "Concentration",
+          "description": "A silvery beam of pale light shines down in a 5-foot-radius, 40-foot-high Cylinder centered on a point within range. Until the spell ends, Dim Light fills the Cylinder, and you can take a Magic action on later turns to move the Cylinder up to 60 feet. When the Cylinder appears, each creature in it makes a Constitution saving throw. On a failed save, a creature takes 2d10 Radiant damage, and if the creature is shape-shifted (as a result of the Polymorph spell, for example), it reverts to its true form and can’t shape-shift until it leaves the Cylinder. On a successful save, a creature takes half as much damage only. A creature also makes this save when the spell’s area moves into its space and when it enters the spell’s area or ends its turn there. A creature makes this save only once per turn. Using a Higher-Level Spell Slot. The damage increases by 1d10 for each spell slot level above 2.",
+          "ritual": false,
+          "concentration": true,
+          "prepared": true
+        },
+        {
+          "id": "spell-5477268",
+          "name": "Thunderwave",
+          "level": 1,
+          "school": "Evocation",
+          "castingTime": "1",
+          "range": "Self",
+          "components": "VS",
+          "duration": "Instantaneous",
+          "description": "You unleash a wave of thunderous energy. Each creature in a 15-foot Cube originating from you makes a Constitution saving throw. On a failed save, a creature takes 2d8 Thunder damage and is pushed 10 feet away from you. On a successful save, a creature takes half as much damage only. In addition, unsecured objects that are entirely within the Cube are pushed 10 feet away from you, and a thunderous boom is audible within 300 feet. Using a Higher-Level Spell Slot. The damage increases by 1d8 for each spell slot level above 1.",
+          "ritual": false,
+          "concentration": false,
+          "prepared": false
+        }
+      ]
+    },
+    "classFeatures": [
+      {
+        "id": "cf-10292213",
+        "name": "Core Druid Traits",
+        "source": "class",
+        "description": "As a Level 1 Character: Gain all the traits in the Core Druid Traits table. Gain the Druid’s level 1 features, which are listed in the Druid Features table. Core Druid Traits Primary Ability Wisdom Hit Point Die D8 per Druid level Saving Throw Proficiencies Intelligence and Wisdom Skill Proficiencies Choose 2: Animal Handling, Arcana, Insight, Medicine, Nature, Perception, Religion, or Survival Weapon Proficiencies Simple weapons Tool Proficiencies Herbalism Kit Armor Training Light armor and Shields Starting Equipment Choose A or B: (A) Leather Armor, Shield, Sickle, Druidic Focus (Quarterstaff), Explorer’s Pack, Herbalism Kit, and 9 GP; or (B) 50 GP"
+      },
+      {
+        "id": "cf-10292214",
+        "name": "Spellcasting",
+        "source": "class",
+        "description": "You have learned to cast spells through studying the mystical forces of nature. See chapter 7 for the rules on spellcasting. The information below details how you use those rules with Druid spells, which appear on the Druid spell list later in the class’s description. Cantrips. You know two cantrips of your choice from the Druid spell list. Whenever you gain a Druid level, you can replace one of your cantrips with another cantrip of your choice from the Druid spell list. When you reach Druid levels 4 and 10, you learn another cantrip of your choice from the Druid spell list, as shown in the Cantrips column of the Druid Features table. Spell Slots. The Druid Features table shows how many spell slots you have to cast your level 1+ spells. You regain all expended slots when you finish a Long Rest. Prepared Spells of Level 1+. You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose four level 1 spells from the Druid spell list. The number of spells on your list increases as you gain Druid levels, as shown in the Prepared Spells column of the Druid Features table. Whenever that number increases, choose additional spells from the Druid spell list until the number of spells on your list matches the number on the table. The chosen spells must be of a level for which you have spell slots. For example, if you’re a level 3 Druid, your list of prepared spells can include six spells of levels 1 and 2 in any combination. If another Druid feature gives you spells that you always have prepared, those spells don’t count against the number of spells you can prepare with this feature, but those spells otherwise count as Druid spells for you. Changing Your Prepared Spells. Whenever you finish a Long Rest, you can change your list of prepared spells, replacing any of the spells with other Druid spells for which you have spell slots. Spellcasting Ability. Wisdom is your spellcasting ability for your Druid spells. Spellcasting Focus. You can use a Druidic Focus as a Spellcasting Focus for your Druid spells."
+      },
+      {
+        "id": "cf-10292215",
+        "name": "Druidic",
+        "source": "class",
+        "description": "You know Druidic, the secret language of Druids. While learning this ancient tongue, you also unlocked the magic of communicating with animals; you always have the Speak with Animals spell prepared. You can use Druidic to leave hidden messages. You and others who know Druidic automatically spot such a message. Others spot the message’s presence with a successful DC 15 Intelligence (Investigation) check but can’t decipher it without magic."
+      },
+      {
+        "id": "cf-10292216",
+        "name": "Primal Order",
+        "source": "class",
+        "description": "You have dedicated yourself to one of the following sacred roles of your choice."
+      },
+      {
+        "id": "cf-10292217",
+        "name": "Wild Shape",
+        "source": "class",
+        "description": "The power of nature allows you to assume the form of an animal. As a Bonus Action, you shape-shift into a Beast form that you have learned for this feature (see Known Forms below). You stay in that form for a number of hours equal to half your Druid level or until you use Wild Shape again, have the Incapacitated condition, or die. You can also leave the form early as a Bonus Action. Number of Uses. You can use Wild Shape twice. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest. You gain additional uses when you reach certain Druid levels, as shown in the Wild Shape column of the Druid Features table. Known Forms. You know four Beast forms for this feature, chosen from among Beast stat blocks that have a maximum Challenge Rating of 1/4 and that lack a Fly Speed. Whenever you finish a Long Rest, you can replace one of your known forms with another eligible form. When you reach certain Druid levels, your number of known forms and the maximum Challenge Rating for those forms increases, as shown in the Beast Shapes table. In addition, starting at level 8, you can adopt a form that has a Fly Speed. When choosing known forms, you may look in the Monster Manual or elsewhere for eligible Beasts if the Dungeon Master permits you to do so. Beast Shapes Druid Level Known Forms Max CR Fly Speed 2 4 1/4 No 4 6 1/2 No 8 8 1 Yes Rules While Shape-Shifted. While in a form, you retain your personality, memories, and ability to speak, and the following rules apply: Temporary Hit Points. When you assume a Wild Shape form, you gain a number of Temporary Hit Points equal to your Druid level. Game Statistics. Your game statistics are replaced by the Beast’s stat block, but you retain your creature type; Hit Points; Hit Point Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. If a skill or saving throw modifier in the Beast’s stat block is higher than yours, use the one in the stat block. No Spellcasting. You can’t cast spells, but shape-shifting doesn’t break your Concentration or otherwise interfere with a spell you’ve already cast. Objects. Your ability to handle objects is determined by the form’s limbs rather than your own. In addition, you choose whether your equipment falls in your space, merges into your new form, or is worn by it. Worn equipment functions as normal, but the DM decides whether it’s practical for the new form to wear a piece of equipment based on the creature’s size and shape. Your equipment doesn’t change size or shape to match the new form, and any equipment that the new form can’t wear must either fall to the ground or merge with the form. Equipment that merges with the form has no effect while you’re in that form."
+      },
+      {
+        "id": "cf-10292218",
+        "name": "Wild Companion",
+        "source": "class",
+        "description": "You can summon a nature spirit that assumes an animal form to aid you. As a Magic action, you can expend a spell slot or a use of Wild Shape to cast the Find Familiar spell without Material components. When you cast the spell in this way, the familiar is Fey and disappears when you finish a Long Rest."
+      },
+      {
+        "id": "cf-10292219",
+        "name": "Druid Subclass",
+        "source": "class",
+        "description": "You gain a Druid subclass of your choice. A subclass is a specialization that grants you features at certain Druid levels. For the rest of your career, you gain each of your subclass’s features that are of your Druid level or lower."
+      },
+      {
+        "id": "cf-10292220",
+        "name": "Ability Score Improvement",
+        "source": "class",
+        "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify. You gain this feature again at Druid levels 8, 12, and 16."
+      }
+    ],
+    "speciesTraits": [],
+    "feats": [
+      {
+        "id": "feat-1789092",
+        "name": "Ability Score Improvement",
+        "description": "General Feat (Prerequisite: Level 4+) Increase one ability score of your choice by 2, or increase two ability scores of your choice by 1. This feat can’t increase an ability score above 20. Repeatable. You can take this feat more than once.",
+        "source": "feat"
+      },
+      {
+        "id": "feat-1789151",
+        "name": "Guide Ability Score Improvements",
+        "description": "The Guide Background allows you to choose between Dexterity, Constitution, and Wisdom. Increase one of these scores by 2 and another one by 1, or increase all three by 1. None of these increases can raise a score above 20.",
+        "source": "feat"
+      },
+      {
+        "id": "feat-1789164",
+        "name": "Magic Initiate (Druid)",
+        "description": "Origin Feat You gain the following benefits. Two Cantrips. You learn two cantrips of your choice from the Druid spell list. Intelligence, Wisdom, or Charisma is your spellcasting ability for this feat’s spells (choose when you select this feat). Level 1 Spell. Choose a level 1 spell from the same list you selected for this feat’s cantrips. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have. Spell Change. Whenever you gain a new level, you can replace one of the spells you chose for this feat with a different spell of the same level from the chosen spell list. Repeatable. You can take this feat more than once, but you must choose a different spell list each time.",
+        "source": "feat"
+      },
+      {
+        "id": "feat-2048517",
+        "name": "Dark Bargain",
+        "description": "At your GM's discretion, you can take a Dark Bargain.",
+        "source": "feat"
+      }
+    ],
+    "proficiencies": {
+      "weapons": [
+        "Simple Weapons",
+        "Martial Weapons"
+      ],
+      "armor": [
+        "Light Armor",
+        "Shields",
+        "Medium Armor"
+      ],
+      "tools": [
+        "Herbalism Kit",
+        "Cartographer's Tools"
+      ],
+      "languages": [
+        "Common",
+        "Sylvan",
+        "Druidic"
+      ]
+    },
+    "appearance": {
+      "gender": "Male",
+      "age": 22,
+      "height": "5'10",
+      "weight": 160,
+      "skin": "Olive",
+      "eyes": "Yellow-gold",
+      "hair": "Dark brown"
+    }
+  }
+]

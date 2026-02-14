@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Single Page Scroll Layout</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            padding: 30px;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #4A90E2;
+            text-decoration: none;
+        }
+        .section {
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #ecf0f1;
+        }
+        .section:last-child {
+            border-bottom: none;
+        }
+        .section h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #3498db;
+        }
+        .ability-scores {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .ability {
+            text-align: center;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border: 1px solid #dee2e6;
+        }
+        .ability-name {
+            font-weight: 600;
+            color: #6c757d;
+            margin-bottom: 8px;
+        }
+        .ability-score {
+            font-size: 2em;
+            font-weight: 600;
+            color: #212529;
+        }
+        .ability-mod {
+            color: #3498db;
+            font-weight: 500;
+        }
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Back to Layout Selection</a>
+        
+        <div class="section">
+            <h1 style="color: #2c3e50; margin-bottom: 10px;">Jaqobis</h1>
+            <p style="color: #6c757d; margin-bottom: 20px;">Druid 4 | Human | Guide</p>
+            <div class="two-column">
+                <div>
+                    <p><strong>AC:</strong> 14</p>
+                    <p><strong>HP:</strong> 32 / 32</p>
+                </div>
+                <div>
+                    <p><strong>Speed:</strong> 30 ft</p>
+                    <p><strong>Initiative:</strong> +2</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Ability Scores</h2>
+            <div class="ability-scores">
+                <div class="ability">
+                    <div class="ability-name">STR</div>
+                    <div class="ability-score">14</div>
+                    <div class="ability-mod">+2</div>
+                </div>
+                <div class="ability">
+                    <div class="ability-name">DEX</div>
+                    <div class="ability-score">14</div>
+                    <div class="ability-mod">+2</div>
+                </div>
+                <div class="ability">
+                    <div class="ability-name">CON</div>
+                    <div class="ability-score">14</div>
+                    <div class="ability-mod">+2</div>
+                </div>
+                <div class="ability">
+                    <div class="ability-name">INT</div>
+                    <div class="ability-score">14</div>
+                    <div class="ability-mod">+2</div>
+                </div>
+                <div class="ability">
+                    <div class="ability-name">WIS</div>
+                    <div class="ability-score">14</div>
+                    <div class="ability-mod">+2</div>
+                </div>
+                <div class="ability">
+                    <div class="ability-name">CHA</div>
+                    <div class="ability-score">14</div>
+                    <div class="ability-mod">+2</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Combat Stats</h2>
+            <div class="two-column">
+                <div>
+                    <p><strong>Armor Class:</strong> 14</p>
+                    <p><strong>Hit Points:</strong> 32 / 32</p>
+                    <p><strong>Hit Dice:</strong> 4d8</p>
+                </div>
+                <div>
+                    <p><strong>Death Saves:</strong> 0 successes, 0 failures</p>
+                    <p><strong>Proficiency Bonus:</strong> +2</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Skills</h2>
+            <p style="color: #6c757d;">Perception +6 | Stealth +6 | Survival +6 | Nature +6 | Animal Handling +6</p>
+        </div>
+        
+        <div class="section">
+            <h2>Spells</h2>
+            <p style="margin-bottom: 10px;"><strong>Spell Slots:</strong></p>
+            <p style="margin-bottom: 5px;">1st Level: 4 / 4</p>
+            <p>2nd Level: 3 / 3</p>
+        </div>
+        
+        <div class="section">
+            <h2>Equipment</h2>
+            <p style="color: #6c757d;">Sickle, Shortbow, Staff, Leather Armor, Shield</p>
+        </div>
+        
+        <div class="section">
+            <h2>Campaign Notes</h2>
+            <p style="color: #6c757d;">Session notes and events will appear here...</p>
+        </div>
+    </div>
+</body>
+</html>

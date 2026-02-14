@@ -1,0 +1,117 @@
+.app {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--body-font);
+}
+
+.app__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: 0 2px 4px var(--shadow);
+}
+
+.app__title {
+  margin: 0;
+  font-family: var(--heading-font);
+  font-size: 1.5rem;
+  color: var(--text-primary);
+}
+
+.app__header-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.app__header-button {
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-tertiary);
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  font-size: 1.25rem;
+  transition: all 0.2s ease;
+}
+
+.app__header-button:hover {
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+}
+
+.app__settings {
+  padding: 1rem;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.app__settings-section {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background: var(--bg-tertiary);
+  border-radius: var(--border-radius);
+  border: 1px solid var(--border-color);
+}
+
+.app__settings-section:last-child {
+  margin-bottom: 0;
+}
+
+.app__import-export {
+  padding: 1rem;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.app__main {
+  flex: 1;
+  overflow: hidden;
+}
+
+.app__toast {
+  position: fixed;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.6rem 1.25rem;
+  background: var(--text-primary);
+  color: var(--bg-primary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 12px var(--shadow);
+  z-index: 1000;
+  animation: app-toast-in 0.2s ease;
+}
+
+@keyframes app-toast-in {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .app__header {
+    padding: 0.75rem 1rem;
+  }
+
+  .app__title {
+    font-size: 1.25rem;
+  }
+}

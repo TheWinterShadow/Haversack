@@ -1,0 +1,346 @@
+.spells {
+  padding: 0.25rem 0;
+}
+
+.spells__title {
+  margin: 0 0 0.4rem 0;
+  font-family: var(--heading-font);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--sheet-text-primary, var(--text-primary));
+}
+
+.spells__no-spells {
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.spells__info {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.spells__stat {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+}
+
+.spells__stat label {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.spells__value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--accent-primary);
+}
+
+.spells__header {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 0.4rem;
+  padding: 0.35rem 0.5rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+}
+
+.spells__header-stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.spells__header-stat--roll .dice-roller__button {
+  padding: 0.2rem 0.4rem;
+  font-size: 0.75rem;
+}
+
+.spells__header-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+}
+
+.spells__header-value {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--sheet-accent, var(--accent-primary));
+}
+
+.spells__section-label {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.spells__slots {
+  margin-bottom: 0.5rem;
+}
+
+.spells__slots .spells__section-label {
+  display: inline;
+  margin-right: 0.35rem;
+}
+
+.spells__slots-strip {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  align-items: center;
+}
+
+.spells__slot-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.4rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+}
+
+.spells__slot-chip .spells__slot-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.spells__slot-label {
+  min-width: 80px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.spells__slot-tracker {
+  display: inline-flex;
+  gap: 0.2rem;
+}
+
+.spells__slot {
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  background: transparent;
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+}
+
+.spells__slot:hover {
+  border-color: var(--accent-primary);
+  transform: scale(1.1);
+}
+
+.spells__slot--expended {
+  color: var(--danger);
+  border-color: var(--danger);
+  background: var(--danger);
+  color: var(--bg-primary);
+}
+
+.spells__slot--animating {
+  animation: spellCast 0.6s ease-out;
+  pointer-events: none;
+}
+
+.spells__slot--animating::before {
+  content: '✨';
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: sparkle 0.6s ease-out;
+  font-size: 1.2em;
+  z-index: 10;
+}
+
+@keyframes sparkle {
+  0% {
+    opacity: 0;
+    transform: translateX(-50%) translateY(0) scale(0);
+  }
+  50% {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-15px) scale(1.5);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-30px) scale(0);
+  }
+}
+
+@keyframes spellCast {
+  0% {
+    transform: scale(1) rotate(0deg);
+    background: var(--bg-tertiary);
+    border-color: var(--border-color);
+    color: var(--text-secondary);
+  }
+  25% {
+    transform: scale(1.3) rotate(90deg);
+    background: var(--accent-primary);
+    border-color: var(--accent-primary);
+    color: var(--bg-primary);
+    box-shadow: 0 0 20px var(--accent-primary);
+  }
+  50% {
+    transform: scale(1.2) rotate(180deg);
+    background: var(--info);
+    border-color: var(--info);
+    box-shadow: 0 0 30px var(--info);
+  }
+  75% {
+    transform: scale(1.1) rotate(270deg);
+    background: var(--danger);
+    border-color: var(--danger);
+    box-shadow: 0 0 15px var(--danger);
+  }
+  100% {
+    transform: scale(1) rotate(360deg);
+    background: var(--danger);
+    border-color: var(--danger);
+    color: var(--bg-primary);
+    box-shadow: 0 0 0px transparent;
+  }
+}
+
+.spells__lists {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.spells__list-block {
+  margin-bottom: 0.2rem;
+}
+
+.spells__list-block .spells__section-label {
+  display: inline;
+  margin-right: 0.35rem;
+}
+
+.spells__spell-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.spells__spell-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.spells__spell-entry {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.spells__spell-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.45rem;
+  background: var(--sheet-bg-secondary, var(--bg-secondary));
+  border: 1px solid var(--sheet-border, var(--border-color));
+  border-radius: 6px;
+}
+
+.spells__spell-row .spells__spell-name {
+  font-size: 0.85rem;
+}
+
+.spells__spell-row .dice-roller__button {
+  padding: 0.2rem 0.35rem;
+  font-size: 0.7rem;
+}
+
+.spells__spell-lvl {
+  font-size: 0.65rem;
+  padding: 0.05rem 0.25rem;
+  background: var(--accent-primary);
+  color: var(--bg-primary);
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.spells__spell-toggle {
+  font-size: 0.75rem;
+  color: var(--accent-primary);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0 0.2rem;
+  line-height: 1;
+}
+
+.spells__spell-toggle:hover {
+  color: var(--text-primary);
+}
+
+.spells__spell-desc-panel {
+  font-size: 0.85rem;
+  color: var(--sheet-text-primary, var(--text-primary));
+  margin-top: 0.2rem;
+  margin-left: 0.35rem;
+  padding: 0.4rem 0.55rem;
+  background: var(--sheet-bg-tertiary, var(--bg-tertiary));
+  border-left: 3px solid var(--sheet-accent, var(--accent-primary));
+  border-radius: 0 4px 4px 0;
+  line-height: 1.45;
+  max-height: 140px;
+  overflow-y: auto;
+}
+
+.spells__spell-name {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.spells__card-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.spells__spell-card {
+  padding: 0.4rem 0.5rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+}
+
+.spells__spell-item {
+  padding: 0.75rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  color: var(--text-primary);
+}
+
+.spells__spell-level {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}

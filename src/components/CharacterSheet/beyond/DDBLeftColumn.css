@@ -1,0 +1,163 @@
+.ddb-left-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.ddb-panel {
+  background: var(--ddb-panel-bg, #fff);
+  border: 2px solid var(--ddb-panel-border, #c41e3a);
+  border-radius: 6px;
+  padding: 0.5rem 0.6rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.ddb-panel__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 0.35rem;
+}
+
+.ddb-panel__row--saves {
+  align-items: center;
+}
+
+.ddb-panel__save-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.2rem 0.35rem;
+  background: #f5f5f5;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+.ddb-panel__save-dot,
+.ddb-panel__save-dot-btn {
+  width: 8px;
+  height: 8px;
+  min-width: 8px;
+  border-radius: 50%;
+  border: 1px solid #999;
+  flex-shrink: 0;
+}
+
+.ddb-panel__save-dot-btn {
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.ddb-panel__save-dot-btn:hover {
+  border-color: var(--ddb-accent, #c41e3a);
+}
+
+.ddb-panel__save-dot--fill,
+.ddb-panel__save-dot-btn.ddb-panel__save-dot--fill {
+  background: #333;
+  border-color: #333;
+}
+
+.ddb-panel__save-item .dice-roller__button {
+  padding: 0.15rem 0.3rem;
+  font-size: 0.65rem;
+  border: 1px solid var(--ddb-accent, #c41e3a);
+  border-radius: 3px;
+}
+
+.ddb-panel__save-abbr {
+  font-weight: 600;
+  color: #333;
+}
+
+.ddb-panel__save-mod {
+  font-weight: 700;
+  color: var(--ddb-accent, #c41e3a);
+}
+
+.ddb-panel__row--senses {
+  flex-direction: column;
+}
+
+.ddb-panel__sense {
+  padding: 0.25rem 0.4rem;
+  background: #f5f5f5;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  color: #333;
+}
+
+.ddb-panel__caption {
+  margin: 0 0 0.35rem 0;
+  font-size: 0.7rem;
+  color: #666;
+}
+
+.ddb-panel__btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0.4rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--ddb-text-on-accent, #fff);
+  background: var(--ddb-accent, #c41e3a);
+  border: 2px solid var(--ddb-accent-hover, #a01830);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.ddb-panel__btn:hover {
+  background: var(--ddb-accent-hover, #a01830);
+}
+
+.ddb-panel__btn-icon {
+  font-size: 0.9rem;
+}
+
+.ddb-panel--details .ddb-panel__detail-head {
+  margin: 0.35rem 0 0.1rem 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #333;
+}
+
+.ddb-panel--details .ddb-panel__detail-head:first-child {
+  margin-top: 0;
+}
+
+.ddb-panel__detail-text {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #555;
+}
+
+.ddb-panel__expand {
+  margin-bottom: 0.5rem;
+  padding: 0.4rem 0;
+  border-top: 1px solid var(--ddb-panel-border, #c41e3a);
+}
+
+.ddb-panel__expand .ddb-panel__caption {
+  margin-bottom: 0.35rem;
+}
+
+.ddb-panel__check {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+  color: #333;
+  cursor: pointer;
+  margin-bottom: 0.2rem;
+}
+
+.ddb-panel__check input {
+  accent-color: var(--ddb-accent, #c41e3a);
+}

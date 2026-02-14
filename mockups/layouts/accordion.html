@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accordion Layout</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #4A90E2;
+            text-decoration: none;
+        }
+        .header {
+            padding: 25px;
+            background: #2c3e50;
+            color: white;
+        }
+        .accordion-item {
+            border-bottom: 1px solid #ecf0f1;
+        }
+        .accordion-header {
+            padding: 20px 25px;
+            background: #f8f9fa;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.2s;
+        }
+        .accordion-header:hover {
+            background: #e9ecef;
+        }
+        .accordion-header.active {
+            background: #e9ecef;
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        .accordion-content.active {
+            max-height: 2000px;
+        }
+        .accordion-body {
+            padding: 25px;
+        }
+        .ability-scores {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 15px;
+        }
+        .ability {
+            text-align: center;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border: 1px solid #dee2e6;
+        }
+        .ability-name {
+            font-weight: 600;
+            color: #6c757d;
+            margin-bottom: 8px;
+        }
+        .ability-score {
+            font-size: 2em;
+            font-weight: 600;
+            color: #212529;
+        }
+        .ability-mod {
+            color: #3498db;
+            font-weight: 500;
+        }
+    </style>
+    <script>
+        function toggleAccordion(id) {
+            const content = document.getElementById(id);
+            const header = event.currentTarget;
+            const isActive = content.classList.contains('active');
+            
+            // Close all
+            document.querySelectorAll('.accordion-content').forEach(item => {
+                item.classList.remove('active');
+            });
+            document.querySelectorAll('.accordion-header').forEach(item => {
+                item.classList.remove('active');
+            });
+            
+            // Open clicked if it wasn't active
+            if (!isActive) {
+                content.classList.add('active');
+                header.classList.add('active');
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Back to Layout Selection</a>
+        
+        <div class="header">
+            <h1>Jaqobis</h1>
+            <p style="opacity: 0.9; margin-top: 5px;">Druid 4 | Human | Guide | AC: 14 | HP: 32/32</p>
+        </div>
+        
+        <div class="accordion-item">
+            <div class="accordion-header active" onclick="toggleAccordion('stats')">
+                <h2>Ability Scores & Skills</h2>
+                <span>▼</span>
+            </div>
+            <div id="stats" class="accordion-content active">
+                <div class="accordion-body">
+                    <div class="ability-scores">
+                        <div class="ability">
+                            <div class="ability-name">STR</div>
+                            <div class="ability-score">14</div>
+                            <div class="ability-mod">+2</div>
+                        </div>
+                        <div class="ability">
+                            <div class="ability-name">DEX</div>
+                            <div class="ability-score">14</div>
+                            <div class="ability-mod">+2</div>
+                        </div>
+                        <div class="ability">
+                            <div class="ability-name">CON</div>
+                            <div class="ability-score">14</div>
+                            <div class="ability-mod">+2</div>
+                        </div>
+                        <div class="ability">
+                            <div class="ability-name">INT</div>
+                            <div class="ability-score">14</div>
+                            <div class="ability-mod">+2</div>
+                        </div>
+                        <div class="ability">
+                            <div class="ability-name">WIS</div>
+                            <div class="ability-score">14</div>
+                            <div class="ability-mod">+2</div>
+                        </div>
+                        <div class="ability">
+                            <div class="ability-name">CHA</div>
+                            <div class="ability-score">14</div>
+                            <div class="ability-mod">+2</div>
+                        </div>
+                    </div>
+                    <p style="margin-top: 20px; color: #6c757d;">Perception +6 | Stealth +6 | Survival +6</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item">
+            <div class="accordion-header" onclick="toggleAccordion('combat')">
+                <h2>Combat Stats</h2>
+                <span>▶</span>
+            </div>
+            <div id="combat" class="accordion-content">
+                <div class="accordion-body">
+                    <p><strong>AC:</strong> 14</p>
+                    <p><strong>HP:</strong> 32 / 32</p>
+                    <p><strong>Initiative:</strong> +2</p>
+                    <p><strong>Speed:</strong> 30 ft</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item">
+            <div class="accordion-header" onclick="toggleAccordion('spells')">
+                <h2>Spells</h2>
+                <span>▶</span>
+            </div>
+            <div id="spells" class="accordion-content">
+                <div class="accordion-body">
+                    <p><strong>Spell Slots:</strong></p>
+                    <p>1st Level: 4 / 4</p>
+                    <p>2nd Level: 3 / 3</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item">
+            <div class="accordion-header" onclick="toggleAccordion('equipment')">
+                <h2>Equipment</h2>
+                <span>▶</span>
+            </div>
+            <div id="equipment" class="accordion-content">
+                <div class="accordion-body">
+                    <p>Sickle, Shortbow, Staff, Leather Armor</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item">
+            <div class="accordion-header" onclick="toggleAccordion('notes')">
+                <h2>Campaign Notes</h2>
+                <span>▶</span>
+            </div>
+            <div id="notes" class="accordion-content">
+                <div class="accordion-body">
+                    <p style="color: #6c757d;">Session notes and events...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,118 @@
+.character-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.4rem 0;
+}
+
+.character-sidebar__block {
+  background: var(--modular-block-bg, var(--bg-secondary));
+  border: 1px solid var(--modular-border, var(--border-color));
+  border-radius: 8px;
+  padding: 0.5rem 0.65rem;
+  box-shadow: 0 1px 2px var(--modular-shadow, rgba(0, 0, 0, 0.06));
+}
+
+.character-sidebar__title {
+  margin: 0 0 0.35rem 0;
+  font-family: var(--heading-font);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--modular-heading, var(--text-primary));
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.character-sidebar__saves {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.character-sidebar__save-row {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 0;
+}
+
+.character-sidebar__save-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  flex: 1;
+  min-width: 0;
+  white-space: normal;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.character-sidebar__save-mod {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--modular-accent, var(--accent-primary));
+  min-width: 2rem;
+  text-align: right;
+}
+
+.character-sidebar__save-row .dice-roller__button {
+  padding: 0.25rem 0.4rem;
+  font-size: 0.75rem;
+  border-radius: 6px;
+}
+
+.character-sidebar__senses {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.character-sidebar__sense {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  padding: 0.1rem 0;
+}
+
+.character-sidebar__sense-label {
+  color: var(--text-secondary);
+}
+
+.character-sidebar__sense-value {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.character-sidebar__profs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.character-sidebar__prof-line {
+  font-size: 0.85rem;
+  margin-bottom: 0.25rem;
+}
+
+.character-sidebar__prof-line:last-child {
+  margin-bottom: 0;
+}
+
+.character-sidebar__prof-label {
+  display: block;
+  font-weight: 600;
+  color: var(--modular-heading, var(--text-secondary));
+  margin-bottom: 0.2rem;
+}
+
+.character-sidebar__prof-list {
+  color: var(--text-primary);
+}
+
+.character-sidebar__empty {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  font-style: italic;
+}
